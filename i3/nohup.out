@@ -1,0 +1,9 @@
+New output: 42
+New output: 43
+Output 42: name = "eDP-1"
+Output 42: ramp_size = 1024
+Output 43: name = "HDMI-A-1"
+Output 43: ramp_size = 1024
+todo: handle signal: Some("NameAcquired")
+todo: handle signal: Some("NameAcquired")
+Error: server disconnected

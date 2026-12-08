@@ -1,0 +1,63 @@
+[
+  {
+    "key": "ctrl+/",
+    "command": "workbench.action.terminal.toggleTerminal",
+  },
+  {
+    "key": "ctrl+;",
+    "command": "editor.action.commentLine",
+    "when": "editorTextFocus && !editorReadOnly",
+  },
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.focusLeftGroup",
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.focusRightGroup",
+  },
+  {
+    "key": "ctrl+j",
+    "command": "workbench.action.focusBelowGroup",
+  },
+  {
+    "key": "ctrl+k",
+    "command": "workbench.action.focusAboveGroup",
+  },
+  {
+    "key": "ctrl+h",
+    "command": "workbench.action.focusPreviousPart",
+    "when": "!editorTextFocus",
+  },
+  {
+    "key": "ctrl+l",
+    "command": "workbench.action.focusNextPart",
+    "when": "!editorTextFocus",
+  },
+  {
+    "key": "ctrl+i",
+    "command": "workbench.action.activityBarLocation.hide",
+  },
+  {
+    "key": "ctrl+i",
+    "command": "workbench.action.toggleActivityBarVisibility",
+  },
+  {
+    "key": "ctrl+t",
+    "command": "workbench.action.selectTheme",
+  },
+  {
+    "key": "ctrl+k ctrl+t",
+    "command": "-workbench.action.selectTheme",
+  },
+  {
+    "key": "ctrl+8",
+    "command": "workbench.action.files.openFolder",
+    "when": "openFolderWorkspaceSupport",
+  },
+  {
+    "key": "ctrl+k ctrl+o",
+    "command": "-workbench.action.files.openFolder",
+    "when": "openFolderWorkspaceSupport",
+  },
+]

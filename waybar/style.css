@@ -1,0 +1,153 @@
+@import url("./colors.css");
+
+* {
+  font-family: JetBrainsMono Nerd Font Mono, monospace;
+}
+
+window#waybar {
+  border-radius: 10px;
+  background-color: rgba(20, 20, 20, 0.31);
+}
+
+#custom-arch {
+  margin-left: 15px;
+  margin-right: 5px;
+  font-size: 19px;
+}
+
+#clock,
+#tray,
+#custom-expand-icon,
+#custom-cpu-expand-icon,
+#battery,
+#window,
+#pulseaudio.microphone,
+#pulseaudio,
+#custom-power,
+#cpu,
+#memory,
+#backlight {
+  background: transparent;
+  padding: 0px 0px;
+  border-radius: 6px;
+  margin: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-right: 14px;
+}
+
+#custom-power {
+  font-size: 14px;
+  margin-right: 6px;
+  margin-left: 5px;
+
+}
+
+#custom-expand-icon {
+  font-size: 17px;
+}
+
+#workspaces {
+  margin-left: 5px;
+}
+
+
+#workspaces button {
+  font-size: 10px;
+  padding: 0 5px;
+  margin-right: 1px;
+  margin: 2px;
+  border-radius: 6px;
+  color: @on_primary_container;
+}
+
+#memory:hover,
+#cpu:hover,
+#battery:hover,
+#backlight:hover,
+#custom-expand-icon:hover,
+#tray:hover,
+#pulseaudio:hover,
+#custom-power:hover,
+#custom-arch:hover {
+
+  opacity: 0.7;
+
+}
+
+#workspaces button:hover {
+  opacity: 0.7;
+}
+
+#workspaces button.active {
+  background-color: @primary;
+  color: @surface;
+}
+
+#workspaces button.urgent {
+  background-color: @error;
+  animation: urgentBlink 1s linear infinite alternate;
+}
+
+#window {
+  color: @primary;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+#clock {
+  padding-left: 8px;
+  font-size: 13px;
+  color: @primary;
+  padding-right: 7px;
+  border: 1px solid @primary;
+  border-radius: 6px;
+  margin-left: 20px;
+}
+
+#tray {
+  padding: 0px 4px;
+}
+
+
+#battery,
+#cpu,
+#memory,
+#custom-power,
+#custom-expand-icon,
+#custom-cpu-expand-icon,
+#backlight,
+#pulseaudio.microphone {
+  color: @secondary;
+}
+
+#pulseaudio.microphone {
+  font-size: 20px;
+}
+
+#pulseaudio {
+  padding: 0px 8px;
+  color: @secondary;
+  font-size: 12px;
+}
+
+#pulseaudio.muted {
+  font-size: 17px;
+}
+
+#battery {
+  padding: 0px 4px;
+  font-size: 12px;
+}
+
+#custom-d {
+  color: @tertiary_container;
+  padding: 0 3px;
+  margin: 1px 0px;
+}
+
+.modules-left,
+.modules-right,
+.modules-center {
+  padding: 2px 0px;
+}

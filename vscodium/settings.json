@@ -1,0 +1,125 @@
+{
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+  },
+
+  "editor.formatOnSave": true,
+  "editor.lineHeight": 0,
+  "editor.fontLigatures": false,
+  "editor.glyphMargin": false,
+  "workbench.iconTheme": "material-icon-theme",
+  "security.workspace.trust.untrustedFiles": "open",
+  "breadcrumbs.enabled": false,
+  "window.titleBarStyle": "native",
+  "window.customMenuBarAltFocus": false,
+  "window.enableMenuBarMnemonics": false,
+  "editor.fontFamily": "'MononokiNerdFontMono-Regular' , 'CaskaydiaCove Nerd Font Mono','JetBrainsMono Nerd Font','GeistMono Nerd Font Propo','Droid Sans Mono', monospace",
+  "editor.fontSize": 14,
+  "editor.mouseWheelZoom": true,
+  "editor.padding.bottom": 7,
+  "editor.padding.top": 7,
+  "editor.smoothScrolling": true,
+  "editor.cursorBlinking": "solid",
+  "editor.lineNumbers": "relative",
+
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.fastScrollSensitivity": 5,
+  "editor.scrollBeyondLastLine": false,
+
+  "vim.useSystemClipboard": true,
+  "vim.smartRelativeLine": true,
+  "vim.hlsearch": true,
+
+  "vim.handleKeys": {
+    "<C-h>": false,
+    "<C-j>": false,
+    "<C-k>": false,
+    "<C-l>": false,
+    "<C-/>": false,
+    "<C-b>": false,
+    "<C-i>": false,
+    "<C-p>": false,
+    "<C-o>": false,
+    "<C-t>": false,
+    "<C-f>": false,
+  },
+
+  "vim.timeout": 200,
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["K"],
+      "commands": ["editor.action.showHover"],
+    },
+
+    {
+      "before": ["<space>", "<space>"],
+      "commands": ["workbench.action.quickOpen"],
+    },
+
+    {
+      "before": ["H"],
+      "commands": ["workbench.action.previousEditor"],
+    },
+    {
+      "before": ["L"],
+      "commands": ["workbench.action.nextEditor"],
+    },
+  ],
+  "workbench.productIconTheme": "material-product-icons",
+  "window.menuBarVisibility": "toggle",
+  "window.customTitleBarVisibility": "never",
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "workbench.colorTheme": "Everforest Dark",
+  "editor.cursorStyle": "block",
+  "vim.cursorStylePerMode.insert": "line",
+  "vim.cursorStylePerMode.normal": "block",
+  "vim.cursorStylePerMode.replace": "block-outline",
+  "vim.cursorStylePerMode.visual": "block",
+  "vim.cursorStylePerMode.visualblock": "block",
+  "vim.cursorStylePerMode.visualline": "block",
+  "editor.lightbulb.enabled": "off",
+  "editor.hover.enabled": "off",
+  "files.autoSave": "afterDelay",
+  "workbench.colorCustomizations": {
+    "editorCursor.foreground": "#00ff00",
+  },
+  "clangd.path": "/home/utsav/.config/VSCodium/User/globalStorage/llvm-vs-code-extensions.vscode-clangd/install/21.1.8/clangd_21.1.8/bin/clangd",
+  "code-runner.runInTerminal": true,
+  "explorer.confirmPasteNative": false,
+  "editor.minimap.size": "fit",
+  "editor.minimap.enabled": false,
+  "workbench.activityBar.location": "hidden",
+  "explorer.confirmDelete": false,
+  "workbench.editorAssociations": {
+    "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+    "*.qrc": "qt-core.qrcEditor",
+  },
+  "qt-core.additionalQtPaths": [
+    {
+      "name": "Qt-5.15.19-linux-g++-x86_64_from_PATH",
+      "path": "/usr/bin/qmake",
+    },
+  ],
+  "workbench.editor.empty.hint": "hidden",
+  //  "editor.hover.enabled": "off",
+}

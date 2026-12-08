@@ -1,0 +1,81 @@
+[global] 
+follow = none
+width = 280
+height = 130
+origin = top-right
+offset = (10, 10)
+indicate_hidden = yes
+shrink = no
+transparency = 100
+notification_height = 0
+separator_height = 2
+padding = 8
+horizontal_padding = 8
+frame_width = 0
+frame_color = "#3e8fb0"
+sort = yes
+idle_threshold = 0 
+font = Mononoki Nerd Font Mono 9,JetBrainsMono Nerd Font 9
+line-height = 0
+markup = full
+# Message format:
+# %a - appname
+# %s - summary
+# %b - body
+# %i - iconname (with path)
+# %I - iconname (without path)
+# %p - progress value (if set)
+# %n - progress value no extra characters
+# %% - literal %
+format = "<b>%a</b>\n<i>%s</i>\n%b"
+alignment = center
+vertical_alignment = center
+# Show age of message if message is older than x seconds
+show_age_threshold = -1
+word_wrap = no
+ellipsize = middle
+ignore_newline = no
+stack_duplicates = true
+hide_duplicate_count = true
+show_indicators = no 
+icon_position = off
+history_length = 20 
+dmenu = /usr/bin/dmenu -p dunst
+browser = /usr/bin/firefox -new-tab
+always_run_script = true
+title = Dunst
+class = Dunst
+startup_notification = false
+verbosity = mesg
+corner_radius = 5
+ignore_dbusclose = false
+mouse_left_click = close_current
+mouse_middle_click = do_action
+mouse_right_click = close_current
+icon_path = ""
+icon_position = left
+max_icon_size = 64
+
+[urgency_low]
+    background = "transparent"
+    highlight = "#31748f"
+    frame_color = "#31748f"
+    default_icon = "dialog-information"
+    format = "<b><span foreground='#31748f'>%s</span></b>\n%b"
+    timeout = 2
+
+[urgency_normal]
+    background = "transparent"
+    highlight = "#f6c177"
+    frame_color = "#f6c177"
+    default_icon = "dialog-warning"
+    format = "<b><span foreground='#f6c177'>%s</span></b>\n%b"
+    timeout = 2
+
+[urgency_critical]
+    background = "transparent"
+    highlight = "#eb6f92"
+    frame_color = "#eb6f92"
+    default_icon = "dialog-error"
+    format = "<b><span foreground='#eb6f92'>%s</span></b>\n%b"
+    timeout = 2
